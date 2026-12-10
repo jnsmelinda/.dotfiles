@@ -42,7 +42,7 @@ export ALIEN_SECTION_VERSION_BG=$COMMON_BG
 
 alien_prompt_section_java_version() {
     JAVA_HOME=$(asdf where java)
-    eval $(cat $JAVA_HOME/release | grep JAVA_VERSION=)
+    eval $(grep 'JAVA_VERSION=' "$JAVA_HOME/release")
 
     __section=(
         content "\ue256 $JAVA_VERSION"
