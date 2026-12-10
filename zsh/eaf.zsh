@@ -30,6 +30,10 @@ alias docker-rm-all='docker rm $(docker ps -aq)'
 alias docker-rmi-all='docker rmi -f $(docker images -aq)'
 alias docker-destroy-all='docker-stop-all && docker-rm-all && docker-rmi-all'
 
+function pidof() {
+	pgrep -x "$1"
+}
+
 function killpidof() {
     if [ $# -eq 1 ]; then
         sudo kill `pidof $1`
