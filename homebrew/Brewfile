@@ -1,55 +1,97 @@
-tap "heroku/brew"
-tap "homebrew/bundle"
-tap "homebrew/cask"
-tap "homebrew/cask-fonts"
-tap "homebrew/core"
-brew "coreutils"
+# Extendable version manager with support for Ruby, Node.js, Erlang & more
 brew "asdf"
+# Bourne-Again SHell, a UNIX command interpreter
 brew "bash"
+# Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
+# GNU Emacs text editor
 brew "emacs"
+# Emacs dependency management
 brew "cask"
+# Get a file from an HTTP, HTTPS or FTP server
+brew "curl"
+# Pack, ship and run any application as a lightweight container
 brew "docker"
-brew "docker-completion"
+# Isolated development environments using Docker
 brew "docker-compose"
-brew "exa"
+# Modern, maintained replacement for ls
+brew "eza"
+# Command-line fuzzy finder written in Go
 brew "fzf"
+# GNU awk utility
 brew "gawk"
+# GitHub command-line tool
 brew "gh"
+# Distributed revision control system
 brew "git"
+# Syntax-highlighting pager for git and diff output
 brew "git-delta"
+# GNU Privacy Guard (OpenPGP)
 brew "gnupg"
+# Improved top (interactive process viewer)
 brew "htop"
+# Lightweight and flexible command-line JSON processor
 brew "jq"
+# Java-based project management
 brew "maven"
-brew "pidof"
-brew "python@3.9"
+# NCurses Disk Usage
+brew "ncdu"
+# Package compiler and linker metadata toolkit
+brew "pkgconf"
+# Version control system designed to be a better CVS
 brew "subversion"
+# User interface to the TELNET protocol
 brew "telnet"
-brew "tldr"
+# Display directories as trees (with optional color/HTML output)
 brew "tree"
+# CLI time zone visualizer
 brew "tz"
+# Executes a program periodically, showing output fullscreen
 brew "watch"
-brew "heroku/brew/heroku"
+# Web browser focusing on privacy
 cask "brave-browser"
-cask "docker"
-cask "fig"
-cask "font-fira-code-nerd-font"
-cask "font-meslo-lg-nerd-font"
-cask "github"
+# App to build and share containerised applications and microservices
+cask "docker-desktop"
 cask "google-backup-and-sync"
+# Client for the Google Drive storage service
 cask "google-drive"
+# HTTP and GraphQL Client
 cask "insomnia"
+# JetBrains tools manager
 cask "jetbrains-toolbox"
+# Password manager app
 cask "keepassxc"
+# Meet, chat, call, and collaborate in just one place
 cask "microsoft-teams"
+# Collaboration platform for API development
 cask "postman"
+# Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
+# Team communication and collaboration software
 cask "slack"
+# Graphical client for Git version control
 cask "sourcetree"
+# System monitor for the menu bar
 cask "stats"
+# JDK from the Eclipse Foundation (Adoptium)
 cask "temurin"
+# Open-source code editor
 cask "visual-studio-code"
+# All-in-One Java Troubleshooting Tool
 cask "visualvm"
+# Native desktop client for WhatsApp
 cask "whatsapp"
+# Video communication and virtual meeting platform
 cask "zoom"
+vscode "dbaeumer.vscode-eslint"
+vscode "donjayamanne.githistory"
+vscode "editorconfig.editorconfig"
+vscode "mcright.auto-save"
+vscode "oracle.oracle-java"
+vscode "peakchen90.open-html-in-browser"
+vscode "ryu1kn.partial-diff"
+vscode "techer.open-in-browser"
+vscode "valentjn.vscode-ltex"
+vscode "yzane.markdown-pdf"
