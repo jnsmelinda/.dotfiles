@@ -12,8 +12,8 @@ export MANPATH="/usr/local/man:$MANPATH"
 export TZ_LIST='US/Eastern,CET'
 
 alias dotfiles="$EDITOR_NOWAIT $HOME/.dotfiles"
-alias la='ls -alh --git'
-alias ls='exa'
+alias la='ls -alh'
+alias ls='eza --time-style long-iso --git --icons'
 alias cat='bat'
 alias visualvm='/Applications/VisualVM.app/Contents/MacOS/visualvm --jdkhome $JAVA_HOME'
 alias jmc='/Applications/JDK\ Mission\ Control.app/Contents/MacOS/jmc -vm $JAVA_HOME/bin'
